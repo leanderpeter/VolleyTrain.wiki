@@ -12,7 +12,6 @@
 ***
 
 ## Core Concept
-### Architektur
 Das Projekt ist als verteiltes System mit moderner 4-Tier Architektur aufgebaut.
 <img src="https://github.com/leanderpeter/VolleyTrain/blob/dev_local/wikiAssets/4-tier-architecture.PNG" width="400">
 
