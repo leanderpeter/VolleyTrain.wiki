@@ -13,7 +13,7 @@
 
 ## Core Concept
 Das Projekt ist als verteiltes System mit moderner 4-Tier Architektur aufgebaut.
-<img src="https://github.com/leanderpeter/VolleyTrain/blob/dev_local/wikiAssets/4-tier-architecture.PNG" width="400">
+<img src="https://github.com/leanderpeter/VolleyTrain/blob/dev_local/wikiAssets/4-tier-architecture.PNG" width="300">
 
 Der Source-Code ist in 4 Schichten aufgeteilt: 
 Presentation Layer (Frontend auf Client-Seite), Service Layer (API), Business Logic Layer (Business-Logik) and Database Layer (Datenbankzugriff/Mapper)
@@ -24,6 +24,6 @@ Anschließend werden die Daten gegebenenfalls im Business Logik Layer (volleytra
 Die Daten werden in Frontend sowie Backend in sogenannten Business-Object-Models gekapselt. Die zugehörigen Klassen sind für das Frontend unter volleytrain/src/api/ und für das Backend unter src/server/bo/ zu finden.
 
 Die Datenbank ist folgendermaßen strukturiert:
-<img src="https://github.com/leanderpeter/VolleyTrain/blob/dev_local/wikiAssets/database-structure.PNG" width="600">
+<img src="https://github.com/leanderpeter/VolleyTrain/blob/dev_local/wikiAssets/database-structure.PNG" width="700">
 
 
