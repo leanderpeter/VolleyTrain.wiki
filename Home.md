@@ -14,7 +14,7 @@
 ## Core Concept
 ### Architektur
 Das Projekt ist als verteiltes System mit moderner 4-Tier Architektur aufgebaut.
-![](wikiAssets\4-tier-architecture.PNG)
+![](https://github.com/leanderpeter/VolleyTrain/blob/dev_local/wikiAssets/4-tier-architecture.PNG)
 Der Source-Code ist in 4 Schichten aufgeteilt: 
 Presentation Layer (Frontend auf Client-Seite), Service Layer (API), Business Logic Layer (Business-Logik) and Database Layer (Datenbankzugriff/Mapper)
 
