@@ -22,6 +22,6 @@ Mithilfe des Moduls mysql-connector-python wird in den Mapper-Dateien unter src/
 Anschließend werden die Daten gegebenenfalls im Business Logik Layer (volleytrainAdministration.py) verarbeitet und daraufhin im Service Layer (main.py) bereitgestellt (-> API). Die Presentation Layer bzw. das Frontend (unter volleytrain/src/ ) greift auf diese Daten zu und zeigt sie an.
 Die Daten werden in Frontend sowie Backend in sogenannten Business-Object-Models gekapselt. Die zugehörigen Klassen sind für das Frontend unter volleytrain/src/api/ und für das Backend unter src/server/bo/ zu finden.
 Die Datenbank ist folgendermaßen strukturiert:
-![](sql\SQL_Workbench\database_scheme.mwb)
+![](https://fakeimg.pl/300/)
 
 
