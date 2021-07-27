@@ -10,3 +10,8 @@
 ***
 
 ***
+
+## Core Concept
+### Architektur
+Das Projekt ist aufgebaut als Verteiltes System mit moderner 4-Tier
+Architektur![](file:///C:/Users/timml/OneDrive/Pictures/4tierarch.PNG)
