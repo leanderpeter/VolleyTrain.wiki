@@ -14,4 +14,4 @@
 ## Core Concept
 ### Architektur
 Das Projekt ist aufgebaut als Verteiltes System mit moderner 4-Tier Architektur
-![](\wikiAssets\4-tier-architecture.PNG)
+![](wikiAssets\4-tier-architecture.PNG)
