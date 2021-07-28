@@ -1,13 +1,13 @@
-### Dashboard ###
+# Dashboard #
  
 
-### Player ### 
+# Player #
 
 
-### Team ### 
+# Team # 
 
 
-### Training ### 
+# Training # 
 
 ## Trainingspläne ## 
 Im Menüpunkt "Trainingspläne" werden alle geplanten und bereits vergangenen Trainings angezeigt, die als sichtbar in der Datenbank gekennzeichnet sind angezeigt. D.h. diese sind nicht archiviert und sind dementsprechend für den User bzw. den Trainer von Bedeutung.
@@ -17,4 +17,4 @@ Die Komponenten hierfür sind **TrainingSchedule.js** sowie **TrainingScheduleEn
 ## Trainingsplanung ##
 
 
-### Exercise ### 
+# Exercise #
