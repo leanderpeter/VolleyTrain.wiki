@@ -15,6 +15,7 @@ Die Methode _getCurrentDateTime()_ holt sich die aktuelle Uhrzeit und Datum bei 
 Die Komponenten hierfür sind **TrainingSchedule.js** sowie **TrainingScheduleEntry.js**.
 
 ## Trainingsplanung ##
+Im Menüpunkt "Trainingsplanung" hat der User die Möglichkeit zwischen zwei Optionen zu wählen. Zum einen kann dieser einen bestehenden Trainingsplan bearbeiten und zum anderen einen neuen erstellen. Bei Letzterem muss der User zunächst das zugehörige Team im Dopdown-Menü auswählen und kann dann fortfahren durch Anklicken von "Trainingsablauf". Hier lässt sich dann ein Trainingsziel hinzufügen und anschließend auf Klicken des Buttons "Weitere Übung hinzufügen" entweder eine Übung aus der Bibliothek hinzufügen (noch nicht implementiert) oder eine neue Übung anlegen (siehe Exercise).
 
 
 # Exercise #
